@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Finance Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Money T</h2>
+
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Transactions</li>
+            <li>Cards</li>
+            <li>Analytics</li>
+            <li>History</li>
+        </ul>
+
+        <div class="pro-box">
+            <p>Switch to Pro</p>
+            <button>Upgrade</button>
+        </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <!-- Header -->
+        <div class="header">
+            <h2>Welcome, ABC👋</h2>
+
+            <div class="header-right">
+                <input type="text" placeholder="Search...">
+                <button id="toggleTheme">🌙</button>
+            </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card income">
+                <p>Total Income</p>
+                <h2>RS:85000</h2>
+            </div>
+
+            <div class="card expense">
+                <p>Total Spending</p>
+                <h2>RS:35000</h2>
+            </div>
+
+            <div class="card goal">
+                <p>Spending Goal</p>
+                <h2>RS:30054</h2>
+            </div>
+
+            <div class="card transaction">
+                <p>Total Transactions</p>
+                <h2><RS:60554>605554</RS:70054></h2>
+            </div>
+        </div>
+
+        <!-- Middle -->
+        <div class="middle">
+
+            <div class="chart">
+                <canvas id="myChart"></canvas>
+            </div>
+
+            <div class="card-ui">
+                <div class="chip"></div>
+                <h3>Debit Card</h3>
+                <p class="number">**** **** **** 1234</p>
+                <p>ABC</p>
+            </div>
+
+        </div>
+
+        <!-- Table -->
+        <div class="table-section">
+            <h3>Latest Transactions</h3>
+
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                </tr>
+
+                <tr>
+                    <td>Dana Schultz</td>
+                    <td>22 Sep</td>
+                    <td>5000</td>
+                </tr>
+
+                <tr>
+                    <td>Jessie Moon</td>
+                    <td>21 Sep</td>
+                    <td>4569</td>
+                </tr>
+
+                <tr>
+                    <td>Carol Emmerich</td>
+                    <td>20 Sep</td>
+                    <td>74562</td>
+                </tr>
+            </table>
+        </div>
+
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
